@@ -10,4 +10,6 @@ Tehnologije:
 - PHP
 - MySQL
 - HTML
+
 - CSS
+![Screenshot](screenshot.png)
